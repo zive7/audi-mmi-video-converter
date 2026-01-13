@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+    <PackageReference Include="FFMpegCore" Version="5.4.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Copy FFmpeg folder to output directory -->
+    <None Include="FFmpeg\**" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Include Audi logo as resource -->
+    <Resource Include="Resources\audi-logo.png" />
+  </ItemGroup>
+
+</Project>
